@@ -25,4 +25,3 @@ def test_errors() -> None:
 
 if __name__ == "__main__":
 	test_errors()
-	print("\nAll error types tested succesfully!")
