@@ -1,4 +1,4 @@
-
+#!/usr/bin/env python3
 def input_temperature(value: str) -> int:
 	return int(value)
 
@@ -13,7 +13,7 @@ def test_temperature(value2) -> None:
 		print(f"Caught input_temperature error: {e}")
 
 if __name__ == "__main__":
-	print("=== Garden Temperature Cehcker ===\n")
+	print("=== Garden Temperature Checker ===\n")
 	test_temperature("25")
 	test_temperature("abc")
 	print("\nAll tests completed - program didn't crash!")

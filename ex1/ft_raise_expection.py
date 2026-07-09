@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 def input_temperature(value: str) -> int:
 	value = int(value)
 	if value < 0:

@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 def garden_operations(errno: int) -> None:
 		if errno == 0:
 			int("abc")
