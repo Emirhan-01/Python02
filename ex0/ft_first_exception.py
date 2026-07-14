@@ -5,7 +5,7 @@ def input_temperature(value: str) -> int:
     return int(value)
 
 
-def test_temperature(value2) -> None:
+def test_temperature(value2: str) -> None:
     print(f"Input data is '{value2}'")
 
     try:

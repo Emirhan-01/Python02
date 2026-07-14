@@ -2,15 +2,15 @@
 
 
 def input_temperature(value: str) -> int:
-    value = int(value)
-    if value < 0:
-        raise ValueError(f"{value}°C is too cold for plants (min 0°C)")
-    if value > 40:
-        raise ValueError(f"{value}°C is too hot for plants (max 40°C)")
-    return value
+    temp_value = int(value)
+    if temp_value < 0:
+        raise ValueError(f"{temp_value}°C is too cold for plants (min 0°C)")
+    if temp_value > 40:
+        raise ValueError(f"{temp_value}°C is too hot for plants (max 40°C)")
+    return temp_value
 
 
-def test_temperature(value2) -> None:
+def test_temperature(value2: str) -> None:
     print(f"Input data is '{value2}'")
 
     try:
