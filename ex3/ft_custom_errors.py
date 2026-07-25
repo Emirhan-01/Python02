@@ -3,8 +3,7 @@
 
 class GardenError(Exception):
     def __init__(self, message: str = "A general garden error occurred"):
-        self.message = message
-        super().__init__(self.message)
+        super().__init__(message)
 
 
 class PlantError(GardenError):
@@ -30,7 +29,7 @@ def check_water(level: int) -> None:
 def test_errors() -> None:
     print("=== Custom Garden Errors Demo ===\n")
 
-    print("Testint PlantError...")
+    print("Testing PlantError...")
     try:
         check_plant("wilting")
     except PlantError as e:

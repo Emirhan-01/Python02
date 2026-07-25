@@ -35,6 +35,10 @@ def test_watering_system(p_type: str) -> None:
 
 if __name__ == "__main__":
     print("=== Garden Watering System ===\n")
-    test_watering_system("valid")
-    test_watering_system("invalid")
-    print("Cleanup always happens, even with errors!")
+    
+    try:
+        test_watering_system("valid")
+        test_watering_system("invalid")
+        
+    finally:
+            print("Cleanup always happens, even with errors!")

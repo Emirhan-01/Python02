@@ -25,6 +25,6 @@ if __name__ == "__main__":
     print("=== Garden Temperature Cehcker ===\n")
     test_temperature("25")
     test_temperature("abc")
-    test_temperature("-50")
     test_temperature("100")
+    test_temperature("-50")
     print("\nAll tests completed - program didn't crash!")
